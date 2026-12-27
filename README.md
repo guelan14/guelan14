@@ -6,7 +6,7 @@
 
 I build web applications and deploy them with Docker, Linux and CI/CD, using AI-assisted development in my workflow. I've delivered 8 web projects to real clients as a freelancer, and I previously worked in the NOC of a provincial fiber-optic network.
 
-📍 Posadas, Argentina · 🇦🇷 🇩🇪 Argentine & German citizen · Open to remote work
+📍 Posadas, Argentina · 🇦🇷 🇩🇪 Argentine & German citizen · Open to on-site and remote work
 
 ## Tech stack
 
