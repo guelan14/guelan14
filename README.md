@@ -1,18 +1,23 @@
-<h1> Hello There !</h1>
-<p align='center'>
-</p>
+# Hi, I'm Miguel 👋
 
-<div size='20px'> Hi! My name is Migue. 
-</div>
+<img width="30%" align="right" alt="Snoopy" src="https://assets.bigcartel.com/product_images/389911812/tboy+swag+snoopy.png?auto=format&fit=max&w=2000" />
 
-<img width="30%" align="right" alt="Github" src="https://assets.bigcartel.com/product_images/389911812/tboy+swag+snoopy.png?auto=format&fit=max&w=2000" />
+**Information Systems Engineer | Full-Stack Developer | DevOps**
 
--  I’m a System Engineering student
+I build web applications and deploy them with Docker, Linux and CI/CD, using AI-assisted development in my workflow. I've delivered 8 web projects to real clients as a freelancer, and I previously worked in the NOC of a provincial fiber-optic network.
 
--  I’m looking to start new interestings proyects 
+📍 Posadas, Argentina · 🇦🇷 🇩🇪 Argentine & German citizen · Open to remote work
 
--  Contact me ! 
+## Tech stack
 
-<h2> Connect with me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"> </h2>
-<a href = 'https://www.linkedin.com/in/miguel-angel-neumann-a45639229'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg"/></a> 
+- **Frontend:** React, Next.js, Svelte, TypeScript, Tailwind CSS
+- **Backend:** Node.js (Express), Nest.js, Python, REST APIs
+- **AI:** LLM API integration, n8n, AI-assisted development (Claude Code, MCP servers, subagents), prompt engineering, machine learning
+- **Mobile:** Flutter
+- **Databases:** PostgreSQL, MySQL, MongoDB, Supabase
+- **Cloud & DevOps:** Docker, Linux, Nginx, GitHub Actions, AWS
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/miguel-angel-neumann) · [Website](https://www.miguelangelneumann.com.ar/)
 
