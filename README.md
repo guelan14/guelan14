@@ -1,4 +1,4 @@
-# Hi, I'm Miguel 👋
+# Hi, I'm Migue 👋
 
 <img width="30%" align="right" alt="Snoopy" src="https://assets.bigcartel.com/product_images/389911812/tboy+swag+snoopy.png?auto=format&fit=max&w=2000" />
 
