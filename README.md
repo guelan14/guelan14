@@ -19,5 +19,5 @@ I build web applications and deploy them with Docker, Linux and CI/CD, using AI-
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/miguel-angel-neumann) · [Website](https://www.miguelangelneumann.com.ar/)
+[LinkedIn](https://www.linkedin.com/in/miguel-angel-neumann) 
 
